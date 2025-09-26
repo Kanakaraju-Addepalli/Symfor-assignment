@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav{
+    background-color: #e8dbdbd8;
+    margin: 20px;
+    padding: 20px;
+}
+body{
+    font-family: sans-serif;
+}
+
+.nav-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 100%;
+    margin: auto;
+}
+
+.nav-heading{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 25px;
+}
+
+.nav-links{
+    display: flex;
+    gap: 13px;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: black;
+}
+
+.icons{
+    display: flex;
+    gap:25px;
+}

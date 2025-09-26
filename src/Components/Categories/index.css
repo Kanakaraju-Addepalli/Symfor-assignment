@@ -1,0 +1,40 @@
+.categories-container{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+}
+
+.categories-heading{
+    font-family: 'Roboto';
+    font-size: 25px;
+}
+
+.view-all-button{
+    background-color: rgb(95, 244, 244);
+    border: none;
+    padding: 9px;
+    border-radius: 10px;
+}
+.card-container{
+    background-color: antiquewhite;
+    height: 100px;
+    width: 100px;
+}
+.items-container{
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    justify-content: space-evenly;
+    padding: 10px;
+    gap: 30px;
+}
+
+li{
+    display: flex;
+    justify-content: center;
+    background-color: bisque;
+    width: 100px;
+    height: 100px;
+    align-items: center;
+    border-radius: 10px;
+}
